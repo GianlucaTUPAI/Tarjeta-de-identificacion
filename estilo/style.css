@@ -1,0 +1,57 @@
+body {
+    margin: 0;
+
+}
+
+.contenedor {
+    display: flex;
+    flex-direction: column;
+    border: 2px solid rgb(219, 170, 170);
+    width: 1300px;
+    margin-left: 100px;
+    width: 50%;
+
+
+}
+
+.portada {
+    background-color: rgb(110, 157, 204);
+    padding: 100px;
+    margin: 0 auto;
+    width: 74%;
+    border-radius: 5px;
+
+
+}
+
+img {
+    width: 230px;
+    height: 230px;
+    border-radius: 100%;
+    border: 2px solid rgb(0, 0, 0);
+    margin-left: 1%;
+    margin-top: 1px;
+    position: absolute;
+}
+
+.name {
+    margin-left: 125px;
+    margin-top: 150px;
+}
+
+
+.letras {
+    font-family: Arial;
+    color: rgb(0, 0, 0);
+    text-align: flex-start;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+.boton {
+    background-color: rgb(235, 230, 230);
+    padding: 3px;
+    margin-left: 30px;
+    width: 100px;
+    border: none;
+}
